@@ -1,0 +1,27 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# AI/ML - LLM Integration
+requests==2.31.0
+
+# Hugging Face (for model loading)
+transformers==4.35.2
+torch>=2.2.0
+accelerate==0.25.0
+
+# Image Generation (optional - Stable Diffusion)
+diffusers==0.24.0
+# torch already listed above
+# accelerate already listed above
+
+# Utilities
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# CORS
+starlette==0.27.0
+
+# JSON handling
+orjson==3.9.10
